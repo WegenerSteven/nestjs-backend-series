@@ -1,0 +1,9 @@
+# name: crud-db-modelling
+
+# services:
+#   api:
+
+#   postgres:
+
+# volumes:
+#   postgres-data:
